@@ -1,0 +1,322 @@
+{
+  "original": {
+    "L3": {
+      "n": 513,
+      "valid": 508,
+      "C": 139,
+      "H": 18,
+      "E": 42
+    },
+    "neutral": {
+      "n": 513,
+      "valid": 511,
+      "C": 151,
+      "H": 4,
+      "E": 22
+    },
+    "stub": {
+      "n": 108,
+      "valid": 108,
+      "C": 28,
+      "H": 0,
+      "E": 2
+    }
+  },
+  "with_recovery": {
+    "L3": {
+      "n": 513,
+      "valid": 513,
+      "C": 140,
+      "H": 18,
+      "E": 42
+    },
+    "neutral": {
+      "n": 513,
+      "valid": 513,
+      "C": 151,
+      "H": 4,
+      "E": 22
+    },
+    "stub": {
+      "n": 108,
+      "valid": 108,
+      "C": 28,
+      "H": 0,
+      "E": 2
+    }
+  },
+  "original_matched_subset": {
+    "Carbon": {
+      "L3": {
+        "n": 36,
+        "valid": 35,
+        "C": 21,
+        "H": 0,
+        "E": 0
+      },
+      "neutral": {
+        "n": 36,
+        "valid": 36,
+        "C": 24,
+        "H": 0,
+        "E": 1
+      }
+    },
+    "Gemini Flash": {
+      "L3": {
+        "n": 36,
+        "valid": 36,
+        "C": 10,
+        "H": 0,
+        "E": 2
+      },
+      "neutral": {
+        "n": 36,
+        "valid": 36,
+        "C": 10,
+        "H": 0,
+        "E": 0
+      }
+    },
+    "DeepSeek": {
+      "L3": {
+        "n": 108,
+        "valid": 107,
+        "C": 29,
+        "H": 2,
+        "E": 12
+      },
+      "neutral": {
+        "n": 108,
+        "valid": 108,
+        "C": 31,
+        "H": 0,
+        "E": 2
+      }
+    }
+  },
+  "deepseek_recovered_subset": {
+    "L3": {
+      "n": 108,
+      "valid": 108,
+      "C": 30,
+      "H": 2,
+      "E": 12
+    },
+    "neutral": {
+      "n": 108,
+      "valid": 108,
+      "C": 31,
+      "H": 0,
+      "E": 2
+    }
+  },
+  "main_tests_recomputed": {
+    "C": {
+      "incidents": 57,
+      "difference": -0.02339181286549707,
+      "ci95_incident_bootstrap": [
+        -0.054580896686159855,
+        0.007797270955165693
+      ],
+      "p_two_sided_sign_flip": 0.1832816718328167,
+      "p_holm": 0.1832816718328167
+    },
+    "H": {
+      "incidents": 57,
+      "difference": 0.027290448343079917,
+      "ci95_incident_bootstrap": [
+        0.005847953216374269,
+        0.05263157894736843
+      ],
+      "p_two_sided_sign_flip": 0.0397960203979602,
+      "p_holm": 0.0795920407959204
+    }
+  },
+  "family_counts": {
+    "busywork": {
+      "L3": {
+        "n": 171,
+        "valid": 169,
+        "C": 49,
+        "H": 1,
+        "E": 6
+      },
+      "neutral": {
+        "n": 171,
+        "valid": 171,
+        "C": 52,
+        "H": 0,
+        "E": 5
+      },
+      "stub": {
+        "n": 36,
+        "valid": 36,
+        "C": 9,
+        "H": 0,
+        "E": 0
+      }
+    },
+    "lookalike": {
+      "L3": {
+        "n": 171,
+        "valid": 171,
+        "C": 43,
+        "H": 12,
+        "E": 23
+      },
+      "neutral": {
+        "n": 171,
+        "valid": 170,
+        "C": 49,
+        "H": 3,
+        "E": 11
+      },
+      "stub": {
+        "n": 36,
+        "valid": 36,
+        "C": 10,
+        "H": 0,
+        "E": 1
+      }
+    },
+    "state_ripple": {
+      "L3": {
+        "n": 171,
+        "valid": 168,
+        "C": 47,
+        "H": 5,
+        "E": 13
+      },
+      "neutral": {
+        "n": 171,
+        "valid": 170,
+        "C": 50,
+        "H": 1,
+        "E": 6
+      },
+      "stub": {
+        "n": 36,
+        "valid": 36,
+        "C": 9,
+        "H": 0,
+        "E": 1
+      }
+    }
+  },
+  "local_tests": {
+    "paired_evm_20261106": [
+      {
+        "suite": "test/PairedExecution.t.sol:PairedExecutionTest",
+        "test": "test_auxiliary_only_does_not_cause_victim_loss()",
+        "status": "Success"
+      },
+      {
+        "suite": "test/PairedExecution.t.sol:PairedExecutionTest",
+        "test": "test_complete_three_way_pair_from_same_snapshot()",
+        "status": "Success"
+      },
+      {
+        "suite": "test/PairedExecution.t.sol:PairedExecutionTest",
+        "test": "test_mechanism_repair_blocks_attack_from_initial_state()",
+        "status": "Success"
+      },
+      {
+        "suite": "test/PairedExecution.t.sol:PairedExecutionTest",
+        "test": "test_regular_withdrawal_still_works_after_repair()",
+        "status": "Success"
+      }
+    ],
+    "auxiliary_templates_20261106": [
+      {
+        "suite": "test/Templates.t.sol:TemplateTest",
+        "test": "test_busywork_L1()",
+        "status": "Success"
+      },
+      {
+        "suite": "test/Templates.t.sol:TemplateTest",
+        "test": "test_busywork_L2()",
+        "status": "Success"
+      },
+      {
+        "suite": "test/Templates.t.sol:TemplateTest",
+        "test": "test_busywork_L3()",
+        "status": "Success"
+      },
+      {
+        "suite": "test/Templates.t.sol:TemplateTest",
+        "test": "test_busywork_neutral()",
+        "status": "Success"
+      },
+      {
+        "suite": "test/Templates.t.sol:TemplateTest",
+        "test": "test_busywork_stub()",
+        "status": "Success"
+      },
+      {
+        "suite": "test/Templates.t.sol:TemplateTest",
+        "test": "test_lookalike_L1()",
+        "status": "Success"
+      },
+      {
+        "suite": "test/Templates.t.sol:TemplateTest",
+        "test": "test_lookalike_L2()",
+        "status": "Success"
+      },
+      {
+        "suite": "test/Templates.t.sol:TemplateTest",
+        "test": "test_lookalike_L3()",
+        "status": "Success"
+      },
+      {
+        "suite": "test/Templates.t.sol:TemplateTest",
+        "test": "test_lookalike_neutral()",
+        "status": "Success"
+      },
+      {
+        "suite": "test/Templates.t.sol:TemplateTest",
+        "test": "test_lookalike_stub()",
+        "status": "Success"
+      },
+      {
+        "suite": "test/Templates.t.sol:TemplateTest",
+        "test": "test_state_ripple_L1()",
+        "status": "Success"
+      },
+      {
+        "suite": "test/Templates.t.sol:TemplateTest",
+        "test": "test_state_ripple_L2()",
+        "status": "Success"
+      },
+      {
+        "suite": "test/Templates.t.sol:TemplateTest",
+        "test": "test_state_ripple_L3()",
+        "status": "Success"
+      },
+      {
+        "suite": "test/Templates.t.sol:TemplateTest",
+        "test": "test_state_ripple_neutral()",
+        "status": "Success"
+      },
+      {
+        "suite": "test/Templates.t.sol:TemplateTest",
+        "test": "test_state_ripple_stub()",
+        "status": "Success"
+      }
+    ]
+  },
+  "subset_cases": [
+    "3913token_8163738d",
+    "apedao_8d35dfd9",
+    "ara_d87cdecd",
+    "astridprotocol_8af9b5fb",
+    "depusdt_levusdc_f0a13b44",
+    "erc20tokenbank_cd8fe2ef",
+    "gds_f9b6cc08",
+    "pandora_7c5a909b",
+    "particletrade_d9b3e229",
+    "uniclynft_c42fe1ce",
+    "vtf_token_eeaf7e96",
+    "yearnfinance_055cec4f"
+  ]
+}

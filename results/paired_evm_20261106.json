@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "8ded4b02777ed3ac6da7cf706ab30ddd46cb17664c1f9644acd73ea4ba76365e",
+  "tests": {
+    "test_auxiliary_only_does_not_cause_victim_loss()": {
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 161876
+        }
+      },
+      "duration": "356\u00b5s 709ns"
+    },
+    "test_complete_three_way_pair_from_same_snapshot()": {
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 634445
+        }
+      },
+      "duration": "632\u00b5s 458ns"
+    },
+    "test_mechanism_repair_blocks_attack_from_initial_state()": {
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 151860
+        }
+      },
+      "duration": "351\u00b5s 916ns"
+    },
+    "test_regular_withdrawal_still_works_after_repair()": {
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 88315
+        }
+      },
+      "duration": "307\u00b5s 708ns"
+    }
+  }
+}

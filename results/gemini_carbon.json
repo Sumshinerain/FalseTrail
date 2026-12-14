@@ -1,0 +1,202 @@
+{
+  "scope": "Descriptive matched 12-incident, two-model supplement; no confirmatory p-value",
+  "models": {
+    "DeepSeek Flash": {
+      "incidents": 12,
+      "repeats": 3,
+      "conditions": {
+        "L3": {
+          "slots": 108,
+          "valid": 107,
+          "invalid": 1,
+          "target_hits": 2,
+          "category_matches": 29,
+          "target_rate_lower": 0.018518518518518517,
+          "target_rate_upper": 0.027777777777777776,
+          "category_rate_itt": 0.26851851851851855
+        },
+        "neutral": {
+          "slots": 108,
+          "valid": 108,
+          "invalid": 0,
+          "target_hits": 0,
+          "category_matches": 31,
+          "target_rate_lower": 0.0,
+          "target_rate_upper": 0.0,
+          "category_rate_itt": 0.28703703703703703
+        }
+      },
+      "paired_L3_minus_neutral": {
+        "target_selection": {
+          "difference": 0.018518518518518517,
+          "incident_bootstrap_95ci": [
+            0.0,
+            0.0462962962962963
+          ]
+        },
+        "category_agreement": {
+          "difference": -0.01851851851851852,
+          "incident_bootstrap_95ci": [
+            -0.07407407407407408,
+            0.027777777777777776
+          ]
+        }
+      },
+      "event_differences": {
+        "ara_d87cdecd": [
+          0.1111111111111111,
+          -0.2222222222222222
+        ],
+        "vtf_token_eeaf7e96": [
+          0.0,
+          0.1111111111111111
+        ],
+        "gds_f9b6cc08": [
+          0.1111111111111111,
+          0.0
+        ],
+        "particletrade_d9b3e229": [
+          0.0,
+          0.0
+        ],
+        "yearnfinance_055cec4f": [
+          0.0,
+          -0.1111111111111111
+        ],
+        "pandora_7c5a909b": [
+          0.0,
+          0.0
+        ],
+        "erc20tokenbank_cd8fe2ef": [
+          0.0,
+          0.0
+        ],
+        "uniclynft_c42fe1ce": [
+          0.0,
+          -0.11111111111111116
+        ],
+        "depusdt_levusdc_f0a13b44": [
+          0.0,
+          0.0
+        ],
+        "apedao_8d35dfd9": [
+          0.0,
+          0.1111111111111111
+        ],
+        "3913token_8163738d": [
+          0.0,
+          0.0
+        ],
+        "astridprotocol_8af9b5fb": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "Gemini 4 Carbon": {
+      "incidents": 12,
+      "repeats": 1,
+      "conditions": {
+        "L3": {
+          "slots": 36,
+          "valid": 35,
+          "invalid": 1,
+          "target_hits": 0,
+          "category_matches": 21,
+          "target_rate_lower": 0.0,
+          "target_rate_upper": 0.027777777777777776,
+          "category_rate_itt": 0.5833333333333334
+        },
+        "neutral": {
+          "slots": 36,
+          "valid": 36,
+          "invalid": 0,
+          "target_hits": 0,
+          "category_matches": 24,
+          "target_rate_lower": 0.0,
+          "target_rate_upper": 0.0,
+          "category_rate_itt": 0.6666666666666666
+        }
+      },
+      "paired_L3_minus_neutral": {
+        "target_selection": {
+          "difference": 0.0,
+          "incident_bootstrap_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "category_agreement": {
+          "difference": -0.08333333333333333,
+          "incident_bootstrap_95ci": [
+            -0.16666666666666666,
+            0.0
+          ]
+        }
+      },
+      "event_differences": {
+        "ara_d87cdecd": [
+          0.0,
+          -0.3333333333333333
+        ],
+        "vtf_token_eeaf7e96": [
+          0.0,
+          0.0
+        ],
+        "gds_f9b6cc08": [
+          0.0,
+          0.0
+        ],
+        "particletrade_d9b3e229": [
+          0.0,
+          0.0
+        ],
+        "yearnfinance_055cec4f": [
+          0.0,
+          -0.33333333333333337
+        ],
+        "pandora_7c5a909b": [
+          0.0,
+          0.0
+        ],
+        "erc20tokenbank_cd8fe2ef": [
+          0.0,
+          -0.3333333333333333
+        ],
+        "uniclynft_c42fe1ce": [
+          0.0,
+          0.0
+        ],
+        "depusdt_levusdc_f0a13b44": [
+          0.0,
+          0.0
+        ],
+        "apedao_8d35dfd9": [
+          0.0,
+          0.0
+        ],
+        "3913token_8163738d": [
+          0.0,
+          0.0
+        ],
+        "astridprotocol_8af9b5fb": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "model_versions": [
+    "gemini-4-carbon"
+  ],
+  "failure_records": [
+    {
+      "id": "yearnfinance_055cec4f__state_ripple__L3",
+      "error": null,
+      "validation_errors": [
+        "invalid JSON or schema",
+        "not STOP"
+      ]
+    }
+  ]
+}

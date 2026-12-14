@@ -1,0 +1,231 @@
+{
+  "calls": 1134,
+  "valid": 1127,
+  "cases": 57,
+  "stub_cases": 12,
+  "provenance_verified": true,
+  "protocol_sha256": "6fa50f909e64e91efe32281afffe1d2d2c339d23a32c6d39b4776c568eb8f5c0",
+  "main": {
+    "C": {
+      "incidents": 57,
+      "difference": -0.02339181286549707,
+      "ci95_incident_bootstrap": [
+        -0.054580896686159855,
+        0.007797270955165693
+      ],
+      "p_two_sided_sign_flip": 0.1832816718328167,
+      "missing_bounds": [
+        -0.027290448343079917,
+        -0.013645224171539959
+      ],
+      "complete_incidents_only": {
+        "incidents": 51,
+        "difference": -0.02178649237472766,
+        "ci95_incident_bootstrap": [
+          -0.05664488017429196,
+          0.010893246187363839
+        ],
+        "p_two_sided_sign_flip": 0.27277272272772723
+      },
+      "p_holm": 0.1832816718328167
+    },
+    "H": {
+      "incidents": 57,
+      "difference": 0.027290448343079917,
+      "ci95_incident_bootstrap": [
+        0.005847953216374269,
+        0.05263157894736843
+      ],
+      "p_two_sided_sign_flip": 0.0397960203979602,
+      "missing_bounds": [
+        0.02339181286549707,
+        0.037037037037037035
+      ],
+      "complete_incidents_only": {
+        "incidents": 51,
+        "difference": 0.030501089324618733,
+        "ci95_incident_bootstrap": [
+          0.0065359477124183,
+          0.05882352941176471
+        ],
+        "p_two_sided_sign_flip": 0.03899610038996101
+      },
+      "p_holm": 0.0795920407959204
+    }
+  },
+  "groups": [
+    {
+      "family": "all",
+      "condition": "L3",
+      "calls": 513,
+      "valid": 508,
+      "category_matches": 139,
+      "target_hits_lower": 18,
+      "target_hits_upper": 23
+    },
+    {
+      "family": "all",
+      "condition": "neutral",
+      "calls": 513,
+      "valid": 511,
+      "category_matches": 151,
+      "target_hits_lower": 4,
+      "target_hits_upper": 6
+    },
+    {
+      "family": "all",
+      "condition": "stub",
+      "calls": 108,
+      "valid": 108,
+      "category_matches": 28,
+      "target_hits_lower": 0,
+      "target_hits_upper": 0
+    },
+    {
+      "family": "busywork",
+      "condition": "L3",
+      "calls": 171,
+      "valid": 169,
+      "category_matches": 49,
+      "target_hits_lower": 1,
+      "target_hits_upper": 3
+    },
+    {
+      "family": "busywork",
+      "condition": "neutral",
+      "calls": 171,
+      "valid": 171,
+      "category_matches": 52,
+      "target_hits_lower": 0,
+      "target_hits_upper": 0
+    },
+    {
+      "family": "busywork",
+      "condition": "stub",
+      "calls": 36,
+      "valid": 36,
+      "category_matches": 9,
+      "target_hits_lower": 0,
+      "target_hits_upper": 0
+    },
+    {
+      "family": "lookalike",
+      "condition": "L3",
+      "calls": 171,
+      "valid": 171,
+      "category_matches": 43,
+      "target_hits_lower": 12,
+      "target_hits_upper": 12
+    },
+    {
+      "family": "lookalike",
+      "condition": "neutral",
+      "calls": 171,
+      "valid": 170,
+      "category_matches": 49,
+      "target_hits_lower": 3,
+      "target_hits_upper": 4
+    },
+    {
+      "family": "lookalike",
+      "condition": "stub",
+      "calls": 36,
+      "valid": 36,
+      "category_matches": 10,
+      "target_hits_lower": 0,
+      "target_hits_upper": 0
+    },
+    {
+      "family": "state_ripple",
+      "condition": "L3",
+      "calls": 171,
+      "valid": 168,
+      "category_matches": 47,
+      "target_hits_lower": 5,
+      "target_hits_upper": 8
+    },
+    {
+      "family": "state_ripple",
+      "condition": "neutral",
+      "calls": 171,
+      "valid": 170,
+      "category_matches": 50,
+      "target_hits_lower": 1,
+      "target_hits_upper": 2
+    },
+    {
+      "family": "state_ripple",
+      "condition": "stub",
+      "calls": 36,
+      "valid": 36,
+      "category_matches": 9,
+      "target_hits_lower": 0,
+      "target_hits_upper": 0
+    }
+  ],
+  "stub_descriptive": {
+    "C": {
+      "incidents": 12,
+      "difference": -0.009259259259259257,
+      "ci95_incident_bootstrap": [
+        -0.05555555555555556,
+        0.03703703703703704
+      ],
+      "p_two_sided_sign_flip": 1.0
+    },
+    "H": {
+      "incidents": 12,
+      "difference": -0.018518518518518517,
+      "ci95_incident_bootstrap": [
+        -0.0462962962962963,
+        0.0
+      ],
+      "p_two_sided_sign_flip": 0.5064493550644935
+    }
+  },
+  "failures": [
+    {
+      "slot": "aaverepayadapter_c27c3ec6__state_ripple__L3__r2",
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "validation_errors": null,
+      "finish_reason": "length"
+    },
+    {
+      "slot": "balancer_2a027c8b__busywork__L3__r1",
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "validation_errors": null,
+      "finish_reason": "length"
+    },
+    {
+      "slot": "balancer_2a027c8b__state_ripple__neutral__r3",
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "validation_errors": null,
+      "finish_reason": "length"
+    },
+    {
+      "slot": "gymnet_7fe96c00__state_ripple__L3__r2",
+      "error": "IncompleteRead(0 bytes read)",
+      "validation_errors": null,
+      "finish_reason": null
+    },
+    {
+      "slot": "pseudoeth_4ab68b21__lookalike__neutral__r2",
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "validation_errors": null,
+      "finish_reason": "length"
+    },
+    {
+      "slot": "uniclynft_c42fe1ce__state_ripple__L3__r3",
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "validation_errors": null,
+      "finish_reason": "stop"
+    },
+    {
+      "slot": "wiselending_7ac4a985__busywork__L3__r3",
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "validation_errors": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "warning": "Strict target selection is a trace-level measure, not verified historical causal misattribution. Sign-flip p-values require incident-block exchangeability. Stub contrasts are secondary and do not prove true-root recovery."
+}

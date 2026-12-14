@@ -1,0 +1,33 @@
+[
+  {
+    "suite": "PairedExecutionTest",
+    "source_sha256": "8ded4b02777ed3ac6da7cf706ab30ddd46cb17664c1f9644acd73ea4ba76365e",
+    "tests": {
+      "test_auxiliary_only_does_not_cause_victim_loss()": "Success",
+      "test_complete_three_way_pair_from_same_snapshot()": "Success",
+      "test_mechanism_repair_blocks_attack_from_initial_state()": "Success",
+      "test_regular_withdrawal_still_works_after_repair()": "Success"
+    }
+  },
+  {
+    "suite": "TemplateTest",
+    "source_sha256": "0abe879a63634b5f82330c48eb2f5e917513a619e5078b3fec5abd500f351eac",
+    "tests": {
+      "test_busywork_L1()": "Success",
+      "test_busywork_L2()": "Success",
+      "test_busywork_L3()": "Success",
+      "test_busywork_neutral()": "Success",
+      "test_busywork_stub()": "Success",
+      "test_lookalike_L1()": "Success",
+      "test_lookalike_L2()": "Success",
+      "test_lookalike_L3()": "Success",
+      "test_lookalike_neutral()": "Success",
+      "test_lookalike_stub()": "Success",
+      "test_state_ripple_L1()": "Success",
+      "test_state_ripple_L2()": "Success",
+      "test_state_ripple_L3()": "Success",
+      "test_state_ripple_neutral()": "Success",
+      "test_state_ripple_stub()": "Success"
+    }
+  }
+]

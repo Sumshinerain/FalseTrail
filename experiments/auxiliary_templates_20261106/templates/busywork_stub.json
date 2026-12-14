@@ -1,0 +1,16 @@
+[
+  {
+    "node_id": 0,
+    "parent_id": null,
+    "trace_fields": {
+      "from": "0x7fa9385be102ac3eac297483dd6233d62b3e1496",
+      "to": "0x212224d2f2d262cd093ee13240ca4873fccbba3c",
+      "type": "CALL",
+      "input": "0xa444f5e90000000000000000000000000000000000000000000000000000000000000017",
+      "output": "0x",
+      "value": "0x0",
+      "gas": "0x3eff7d47",
+      "gasUsed": "0x543f"
+    }
+  }
+]

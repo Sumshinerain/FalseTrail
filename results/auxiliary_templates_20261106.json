@@ -1,0 +1,155 @@
+{
+  "archive_sha256": "0abe879a63634b5f82330c48eb2f5e917513a619e5078b3fec5abd500f351eac",
+  "tests": {
+    "test_busywork_L1()": {
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 46424
+        }
+      },
+      "duration": "2ms 197\u00b5s 167ns"
+    },
+    "test_busywork_L2()": {
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 51773
+        }
+      },
+      "duration": "2ms 195\u00b5s 666ns"
+    },
+    "test_busywork_L3()": {
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 62395
+        }
+      },
+      "duration": "2ms 224\u00b5s 42ns"
+    },
+    "test_busywork_neutral()": {
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 62670
+        }
+      },
+      "duration": "2ms 197\u00b5s 459ns"
+    },
+    "test_busywork_stub()": {
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 64604
+        }
+      },
+      "duration": "2ms 224\u00b5s 125ns"
+    },
+    "test_lookalike_L1()": {
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 76927
+        }
+      },
+      "duration": "2ms 118\u00b5s 792ns"
+    },
+    "test_lookalike_L2()": {
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 86851
+        }
+      },
+      "duration": "2ms 141\u00b5s 500ns"
+    },
+    "test_lookalike_L3()": {
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 106488
+        }
+      },
+      "duration": "2ms 171\u00b5s 83ns"
+    },
+    "test_lookalike_neutral()": {
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 106716
+        }
+      },
+      "duration": "2ms 179\u00b5s"
+    },
+    "test_lookalike_stub()": {
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 64650
+        }
+      },
+      "duration": "2ms 207\u00b5s 333ns"
+    },
+    "test_state_ripple_L1()": {
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 90759
+        }
+      },
+      "duration": "2ms 150\u00b5s 208ns"
+    },
+    "test_state_ripple_L2()": {
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 104379
+        }
+      },
+      "duration": "2ms 155\u00b5s 625ns"
+    },
+    "test_state_ripple_L3()": {
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 131449
+        }
+      },
+      "duration": "2ms 153\u00b5s 41ns"
+    },
+    "test_state_ripple_neutral()": {
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 121733
+        }
+      },
+      "duration": "2ms 209\u00b5s 958ns"
+    },
+    "test_state_ripple_stub()": {
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 64606
+        }
+      },
+      "duration": "2ms 157\u00b5s 125ns"
+    }
+  }
+}
